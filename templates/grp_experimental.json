@@ -1,0 +1,79 @@
+{
+  "code": "grp_experimental",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовой региональный продукт на экспериментальной основе"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "GDP_VARIANT": "EXPERIMENTAL"
+    },
+    "cells": [
+      {
+        "cell": "A13",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "stop": "валовой внутренний продукт методом производства представляет",
+    "blocks": [
+      {
+        "start": {
+          "col": "B",
+          "regex": "вдс, млн тенге"
+        },
+        "header_rows": [
+          1,
+          2
+        ],
+        "first_row": 3,
+        "first_col": "B",
+        "ignore": "3\\. методологические пояснения",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              2
+            ]
+          }
+        ],
+        "col_labels": {
+          "ВДС, млн тенге": {},
+          "Прочие отрасли": {
+            "activity": "AGG:OTHER_ACTIVITIES"
+          },
+          "Чистые налоги на продукты и импорт": {
+            "indicator": "NET_PRODUCT_TAX",
+            "activity": null
+          },
+          "ВРП, млн.тенге": {
+            "indicator": "GRP",
+            "activity": null
+          },
+          "Удельный вес регионов в ВВП, в процентах": {
+            "indicator": "GRP_SHARE",
+            "activity": null,
+            "unit": "PCT"
+          },
+          "ВРП на душу населения, тыс.тенге": {
+            "indicator": "GRP_PER_CAPITA",
+            "activity": null,
+            "unit": "KZT_THS"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

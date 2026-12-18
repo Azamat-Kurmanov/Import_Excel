@@ -1,0 +1,58 @@
+{
+  "code": "output_regions",
+  "source": "BNS",
+  "priority": 120,
+  "signature": {
+    "all": [
+      "Выпуск по видам экономической деятельности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "OUTPUT",
+      "unit": "KZT_MLN"
+    },
+    "cells": [
+      {
+        "cell": "B1",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "stop": "\\* уточненные",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего": {
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "code": "loans_regions_overdue",
+  "source": "NBK",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Просроченная задолженность по кредитам банковского сектора в региональном разрезе"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_OVERDUE",
+      "unit": "KZT_MLN"
+    },
+    "stop": "1 - с учетом",
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5,
+          6
+        ],
+        "first_row": 8,
+        "first_col": "B",
+        "mode": "sticky",
+        "skip": "в том числе|из них|всего|в национальной валюте",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          },
+          {
+            "axis": "LOAN_TERM",
+            "rows": [
+              5
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              6
+            ]
+          }
+        ],
+        "col_labels": {
+          "всего": {
+            "LOAN_TERM": null,
+            "CURRENCY": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Всего по республике": {
+            "BORROWER": null,
+            "region": "0"
+          },
+          "Юридическим лицам*, всего": {
+            "BORROWER": "LEGAL",
+            "region": "0"
+          },
+          "Физическим лицам**, всего": {
+            "BORROWER": "INDIVIDUAL",
+            "region": "0"
+          },
+          "Индивидуальным предпринимателям, получившим кредит для целей осуществления предпринимательской деятельности, всего": {
+            "BORROWER": "SOLE_TRADER",
+            "region": "0"
+          }
+        }
+      }
+    ]
+  }
+}

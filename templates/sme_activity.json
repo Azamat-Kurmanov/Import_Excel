@@ -1,0 +1,63 @@
+{
+  "code": "sme_activity",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Основные показатели деятельности субъектов МСП в разрезе видов экономической деятельности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "col_labels": {
+          "Количество зарегистрированных субъектов МСП, ед.": {
+            "indicator": "SME_REGISTERED",
+            "unit": "COUNT"
+          },
+          "Количество действующих субъектов МСП, ед.": {
+            "indicator": "SME_ACTIVE",
+            "unit": "COUNT"
+          },
+          "Численность занятых в МСП, человек": {
+            "indicator": "SME_EMPLOYED",
+            "unit": "PERSON"
+          },
+          "Выпуск продукции субъектами МСП, млн. тенге": {
+            "indicator": "SME_OUTPUT",
+            "unit": "KZT_MLN"
+          }
+        },
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Всего": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

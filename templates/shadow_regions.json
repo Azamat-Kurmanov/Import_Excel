@@ -1,0 +1,47 @@
+{
+  "code": "shadow_regions",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Доля ненаблюдаемой экономики в Валовом внутреннем продукте",
+      "код КАТО"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "SHADOW_SHARE_GDP",
+      "unit": "PCT",
+      "SHADOW_TYPE": "TOTAL"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

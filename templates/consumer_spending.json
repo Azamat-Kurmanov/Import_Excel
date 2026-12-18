@@ -1,0 +1,45 @@
+{
+  "code": "consumer_spending",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Потребительские расходы домашних хозяйств"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "CONSUMER_SPENDING",
+      "unit": "KZT"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          4
+        ],
+        "first_row": 5,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

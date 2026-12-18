@@ -1,0 +1,57 @@
+{
+  "code": "sna_aggregates",
+  "source": "BNS",
+  "priority": 130,
+  "signature": {
+    "all": [
+      "Агрегаты системы национальных счетов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "labels": {
+          "Валовая добавленная стоимость": {
+            "indicator": "GVA"
+          },
+          "Валовой внутренний продукт": {
+            "indicator": "GDP",
+            "GDP_VARIANT": "BASE"
+          },
+          "Валовая прибыль и валовой смешанный доход": {
+            "indicator": "GDP",
+            "GDP_VARIANT": "BASE",
+            "GDP_INCOME": "PROFIT"
+          },
+          "Валовой национальный доход": {
+            "indicator": "GROSS_NATIONAL_INCOME"
+          },
+          "Валовой располагаемый доход": {
+            "indicator": "GROSS_DISPOSABLE_INCOME"
+          },
+          "Валовое сбережение": {
+            "indicator": "GROSS_SAVING"
+          }
+        }
+      }
+    ]
+  }
+}

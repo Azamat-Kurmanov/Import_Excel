@@ -1,0 +1,103 @@
+{
+  "code": "loans_objects_rates",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Средневзвешенные ставки вознаграждения по кредитам, выданным банковским сектором в разрезе объектов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_RATE",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "stop": "\\* расчет",
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "в т.ч. по выданным на|из общего объема.*|справочно",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "labels": {
+          "По общему объему кредитов": {
+            "BORROWER": null,
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "по кредитам субъектам предпринимательства (включая ИП)": {
+            "BORROWER": "BUSINESS",
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "по кредитам населению": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "Средневзвешенные ставки по кредитам населению на потребительские цели (иные, чем приобретение автотранспорта)": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "TOTAL"
+          },
+          "приобретение оборотных средств": {
+            "LOAN_PURPOSE": "WORKING_CAPITAL"
+          },
+          "приобретение основных фондов": {
+            "LOAN_PURPOSE": "FIXED_ASSETS"
+          },
+          "строительство, реконструкцию и приобретение недвижимости": {
+            "LOAN_PURPOSE": "CONSTRUCTION"
+          },
+          "инвестиции и приобретение ценных бумаг": {
+            "LOAN_PURPOSE": "INVESTMENT"
+          },
+          "приобретение автотранспорта": {
+            "LOAN_PURPOSE": "CAR"
+          },
+          "иные потребительские цели": {
+            "LOAN_PURPOSE": "OTHER_CONSUMER"
+          },
+          "прочие цели": {
+            "LOAN_PURPOSE": "OTHER_OBJECT"
+          },
+          "Кредиты с обеспечением": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "SECURED"
+          },
+          "Беззалоговые кредиты": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "UNSECURED"
+          },
+          "из них беспроцентные кредиты, не включая кредитные карты": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "INTEREST_FREE"
+          }
+        }
+      }
+    ]
+  }
+}

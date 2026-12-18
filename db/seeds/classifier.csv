@@ -1,0 +1,25 @@
+code,name,auto_create
+BOP_ITEM,Статья платёжного баланса,false
+BUDGET_ITEM,Статья бюджета,true
+BUDGET_LEVEL,Уровень бюджета,false
+TRANSFER_GROUP,Группа трансфертов,false
+BORROWER,Заёмщик,false
+LOAN_TERM,Срок кредита,false
+CURRENCY,Валюта,false
+LOAN_PURPOSE,Цель кредита,false
+COLLATERAL,Обеспечение кредита,false
+OWNERSHIP,Форма собственности,false
+ENTERPRISE_SIZE,Размер предприятия,false
+SME_TYPE,Тип субъекта МСП,false
+GDP_USE,Компонент использования ВВП,false
+GDP_INCOME,Компонент доходов ВВП,false
+GDP_PRODUCTION,Компонент ВВП методом производства,false
+GDP_VARIANT,Вариант расчёта ВВП,false
+SNA_SECTOR,Сектор экономики,false
+SHADOW_TYPE,Вид ненаблюдаемой экономики,false
+FIN_INSTRUMENT,Финансовый инструмент,false
+BALANCE_SIDE,Сторона баланса,false
+QUINTILE,Квинтильная группа населения,false
+LOCALITY,Тип местности,false
+SEX,Пол,false
+PRODUCT,Товары и услуги,false

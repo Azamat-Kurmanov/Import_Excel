@@ -1,0 +1,54 @@
+{
+  "code": "quasi_gva_size",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "ВДС малых, средних и крупных предприятий квазигосударственного сектора"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "QUASI_GVA",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "C",
+        "ignore": "секция .*",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          },
+          {
+            "axis": "ENTERPRISE_SIZE",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Валовая добавленная стоимость": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

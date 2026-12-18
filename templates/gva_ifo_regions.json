@@ -1,0 +1,58 @@
+{
+  "code": "gva_ifo_regions",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Индекс физического объема ВДС по видам экономической деятельности",
+      "Информация и связь"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_IFO",
+      "unit": "PCT"
+    },
+    "stop": "1\\) в связи",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего": {
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code",
+            "carry": true
+          },
+          {
+            "axis": "region",
+            "col": "B",
+            "carry": true
+          },
+          {
+            "axis": "period",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

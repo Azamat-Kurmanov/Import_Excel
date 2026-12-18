@@ -1,0 +1,90 @@
+{
+  "code": "supply_table",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "1. Ресурсы в основных ценах, переход к ценам покупателя"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "SUPPLY_OUTPUT",
+      "unit": "KZT_THS",
+      "region": "0"
+    },
+    "cells": [
+      {
+        "cell": "A2",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "blocks": [
+      {
+        "header_rows": [
+          5,
+          6,
+          7
+        ],
+        "first_row": 8,
+        "first_col": "D",
+        "ignore": "\\d+|секция .*",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего по отраслям": {
+            "indicator": "SUPPLY_OUTPUT",
+            "activity": null
+          },
+          "Импорт товаров и услуг": {
+            "indicator": "SUPPLY_IMPORT",
+            "activity": null
+          },
+          "Ресурсы продукции в основных ценах": {
+            "indicator": "SUPPLY_BASIC",
+            "activity": null
+          },
+          "Наценки": {
+            "indicator": "SUPPLY_MARGINS",
+            "activity": null
+          },
+          "Чистые налоги на продукты": {
+            "indicator": "SUPPLY_NET_TAXES",
+            "activity": null
+          },
+          "Налоги на продукты (НДС, акцизы, таможенные пошлины)": {
+            "indicator": "SUPPLY_PRODUCT_TAXES",
+            "activity": null
+          },
+          "Субсидии на продукты": {
+            "indicator": "SUPPLY_SUBSIDIES",
+            "activity": null
+          },
+          "Ресурсы в ценах покупателя": {
+            "indicator": "SUPPLY_PURCHASER",
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "PRODUCT",
+            "col": "C"
+          }
+        ],
+        "labels": {
+          "Всего выпуск": {
+            "PRODUCT": null
+          }
+        }
+      }
+    ]
+  }
+}

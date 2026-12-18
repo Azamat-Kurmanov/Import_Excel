@@ -1,0 +1,102 @@
+{
+  "code": "loans_total_rates",
+  "source": "NBK",
+  "priority": 90,
+  "signature": {
+    "all": [
+      "Ставки вознаграждения по кредитам, выданным банковским сектором"
+    ],
+    "none": [
+      "в разрезе объектов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_RATE",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "stop": "банковский сектор включает",
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "в том числе.*|из общей суммы кредитов.*",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "LOAN_TERM",
+            "col": "A",
+            "carry": true
+          }
+        ],
+        "labels": {
+          "По всем кредитам": {
+            "BORROWER": null,
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "по кредитам, выданным субъектам предпринимательства": {
+            "BORROWER": "BUSINESS",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "субъектам малого предпринимательства": {
+            "BORROWER": "SMALL",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "субъектам среднего предпринимательства": {
+            "BORROWER": "MEDIUM",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "субъектам крупного предпринимательства": {
+            "BORROWER": "LARGE",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "по кредитам, выданным населению": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": null
+          },
+          "по ипотечным займам": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": "MORTGAGE"
+          },
+          "по займам на потребительские цели": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": "CONSUMER"
+          },
+          "по займам на прочие цели": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_TERM": null,
+            "LOAN_PURPOSE": "OTHER"
+          }
+        }
+      }
+    ]
+  }
+}

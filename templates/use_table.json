@@ -1,0 +1,142 @@
+{
+  "code": "use_table",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "2. Использование товаров и услуг в ценах покупателя"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "USE_INTERMEDIATE",
+      "unit": "KZT_THS",
+      "region": "0"
+    },
+    "cells": [
+      {
+        "cell": "A2",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "blocks": [
+      {
+        "header_rows": [
+          5,
+          6,
+          7
+        ],
+        "first_row": 8,
+        "first_col": "D",
+        "ignore": "\\d+|секция .*",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "col_labels": {
+          "Использование продукции в отраслях экономики": {
+            "activity": null
+          },
+          "Расходы на конечное потребление домашних хозяйств": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "HOUSEHOLDS"
+          },
+          "Расходы на конечное потребление органов государственного управления": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "GOVERNMENT"
+          },
+          "Расходы на конечное потребление НКООДХ": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "NPISH"
+          },
+          "Конечное потребление, всего": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "FINAL_CONSUMPTION"
+          },
+          "Валовое накопление основного капитала": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "GFCF"
+          },
+          "Изменение запасов материальных оборотных средств": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "INVENTORIES"
+          },
+          "Приобретение минус выбытие ценностей": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "VALUABLES"
+          },
+          "Валовое накопление, всего": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "GCF"
+          },
+          "Экспорт товаров и услуг": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null,
+            "GDP_USE": "EXPORT"
+          },
+          "Конечный спрос": {
+            "indicator": "USE_FINAL_DEMAND",
+            "activity": null
+          },
+          "Общий спрос на товары и услуги": {
+            "indicator": "USE_TOTAL",
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "PRODUCT",
+            "col": "C"
+          }
+        ],
+        "labels": {
+          "Итого": {
+            "PRODUCT": null
+          },
+          "Оплата труда": {
+            "PRODUCT": null,
+            "indicator": "GVA",
+            "GDP_INCOME": "COMPENSATION"
+          },
+          "Другие налоги на производство за вычетом субсидий на производство": {
+            "PRODUCT": null,
+            "indicator": "GVA",
+            "GDP_INCOME": "OTHER_TAXES"
+          },
+          "Потребление основного капитала": {
+            "PRODUCT": null,
+            "indicator": "GVA",
+            "GDP_INCOME": "FIXED_CAPITAL"
+          },
+          "Чистая прибыль, чистый смешанный доход": {
+            "PRODUCT": null,
+            "indicator": "GVA",
+            "GDP_INCOME": "NET_PROFIT"
+          },
+          "Валовая добавленная стоимость": {
+            "PRODUCT": null,
+            "indicator": "GVA"
+          },
+          "Выпуск в основных ценах": {
+            "PRODUCT": null,
+            "indicator": "OUTPUT"
+          }
+        }
+      }
+    ]
+  }
+}

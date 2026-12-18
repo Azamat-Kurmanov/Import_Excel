@@ -1,0 +1,137 @@
+{
+  "code": "transfers_regions",
+  "source": "MF",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Аналитический отчет о реализации целевых текущих трансфертов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "MF",
+      "unit": "KZT_THS"
+    },
+    "cells": [
+      {
+        "cell": "A1",
+        "axis": "period",
+        "regex": "на \\d+ \\w+ \\d{4} года"
+      }
+    ],
+    "blocks": [
+      {
+        "header_rows": [
+          5
+        ],
+        "first_row": 6,
+        "first_col": "G",
+        "mode": "sticky",
+        "ignore": "в том числе",
+        "col_labels": {
+          "3": {
+            "indicator": "TRANSFER_BUDGET"
+          },
+          "4": {
+            "indicator": "TRANSFER_ALLOCATED"
+          },
+          "5": {
+            "indicator": "TRANSFER_OBLIGATIONS"
+          },
+          "6": {
+            "indicator": "TRANSFER_PAID"
+          },
+          "7": {
+            "indicator": "TRANSFER_EXEC_PCT",
+            "unit": "PCT"
+          },
+          "8": {
+            "indicator": "TRANSFER_UNEXECUTED"
+          },
+          "9": {
+            "indicator": "TRANSFER_SAVING"
+          },
+          "10": {
+            "indicator": "TRANSFER_SAVING_PROCUREMENT"
+          },
+          "11": {
+            "indicator": "TRANSFER_SAVING_PAYROLL"
+          },
+          "12": {
+            "indicator": "TRANSFER_UNDERSPENT"
+          },
+          "13": {
+            "indicator": "TRANSFER_UNDERSPENT_SUPPLIERS"
+          },
+          "14": {
+            "indicator": "TRANSFER_UNDERSPENT_PROCUREMENT"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code",
+            "carry": true,
+            "resets": [
+              "TRANSFER_GROUP",
+              "BUDGET_ITEM"
+            ]
+          },
+          {
+            "axis": "region",
+            "col": "F",
+            "carry": true
+          },
+          {
+            "axis": "BUDGET_ITEM",
+            "by": "path",
+            "cols": [
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "name_col": "F",
+            "top_resets": [
+              "TRANSFER_GROUP"
+            ]
+          }
+        ],
+        "labels": {
+          "Итого": {
+            "region": "0",
+            "TRANSFER_GROUP": null
+          },
+          "Всего целевых трансфертов": {
+            "region": "0",
+            "TRANSFER_GROUP": "TARGET"
+          },
+          "Текущие программы": {
+            "TRANSFER_GROUP": "CURRENT",
+            "BUDGET_ITEM": {
+              "level": 1
+            }
+          },
+          "Программы развития": {
+            "TRANSFER_GROUP": "DEVELOPMENT",
+            "BUDGET_ITEM": {
+              "level": 1
+            }
+          },
+          "Кредиты": {
+            "TRANSFER_GROUP": "CREDIT",
+            "BUDGET_ITEM": {
+              "level": 1
+            }
+          }
+        },
+        "notes": {
+          "for_col": "P",
+          "amount_col": "S",
+          "text_col": "T"
+        }
+      }
+    ]
+  }
+}

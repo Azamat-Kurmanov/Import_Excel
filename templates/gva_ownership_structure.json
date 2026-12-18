@@ -1,0 +1,58 @@
+{
+  "code": "gva_ownership_structure",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Удельный вес Валовой добавленной стоимости по формам собственности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_STRUCTURE",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          },
+          {
+            "axis": "OWNERSHIP",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого по отраслям": {
+            "activity": null,
+            "GDP_PRODUCTION": "INDUSTRIES"
+          }
+        },
+        "col_labels": {
+          "Структура ВДС по формам собственности в разрезе видов экономической деятельности": {}
+        }
+      }
+    ]
+  }
+}

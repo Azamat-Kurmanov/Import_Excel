@@ -1,0 +1,61 @@
+{
+  "code": "gva_ifo_regions_oked_old",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Индекс физического объема ВДС по видам экономической деятельности",
+      "Транспорт и связь"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_IFO",
+      "unit": "PCT"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              3
+            ],
+            "scheme": [
+              "OKED_OLD",
+              "AGG"
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего": {
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code",
+            "carry": true
+          },
+          {
+            "axis": "region",
+            "col": "B",
+            "carry": true
+          },
+          {
+            "axis": "period",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

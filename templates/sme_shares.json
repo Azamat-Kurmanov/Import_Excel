@@ -1,0 +1,99 @@
+{
+  "code": "sme_shares",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "юридические лица малого предпринимательства"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "unit": "PCT",
+      "region": "0",
+      "period": "release_year_start"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "col_labels": {
+          "количество зарегистрированных субъектов": {
+            "indicator": "SME_REGISTERED_SHARE"
+          },
+          "количество действующих субъектов": {
+            "indicator": "SME_ACTIVE_SHARE"
+          },
+          "численность занятых": {
+            "indicator": "SME_EMPLOYED_SHARE"
+          },
+          "выпуск продукции": {
+            "indicator": "SME_OUTPUT_SHARE"
+          }
+        },
+        "labels": {
+          "предприятия малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "на предприятиях малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "предприятиями малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "юридические лица малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "предприятия среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "на предприятиях среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "предприятиями среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "юридические лица среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "индивидуальные предприниматели": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "у индивидуальных предпринимателей": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "индивидуальными предпринимателями": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "крестьянские или фермерские хозяйства": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          },
+          "в крестьянских или фермерских хозяйствах": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          },
+          "крестьянскими или фермерскими хозяйствами": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          }
+        }
+      }
+    ]
+  }
+}

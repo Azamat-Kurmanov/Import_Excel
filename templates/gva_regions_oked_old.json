@@ -1,0 +1,68 @@
+{
+  "code": "gva_regions_oked_old",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Валовая добавленная стоимость по видам экономической деятельности",
+      "Транспорт и связь",
+      "код КАТО"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN"
+    },
+    "stop": "1\\) расчеты",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              3
+            ],
+            "scheme": [
+              "OKED_OLD",
+              "AGG"
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего": {
+            "indicator": "GRP",
+            "activity": null
+          },
+          "КИУФП": {
+            "indicator": "GRP",
+            "GDP_PRODUCTION": "FISIM",
+            "activity": null
+          },
+          "Чистые налоги на продукты и импорт": {
+            "indicator": "NET_PRODUCT_TAX",
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "B",
+            "carry": true
+          },
+          {
+            "axis": "period",
+            "col": "B"
+          }
+        ],
+        "ignore": "\\d{1,2}"
+      }
+    ]
+  }
+}

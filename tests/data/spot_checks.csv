@@ -1,0 +1,94 @@
+sheet_no;cell;amount;axes
+1;CC178;1.0737556796959;{"indicator": "BOP", "unit": "USD_MLN", "region": "0", "BOP_ITEM": "BFPADCB_L_BP6_USD", "period": ["2015-07-01", "2015-09-30"]}
+6;T24;1050219.48469272;{"indicator": "LOAN_ISSUED", "unit": "KZT_MLN", "region": "0", "BORROWER": "LARGE", "period": ["2026-07-01", "2026-07-31"]}
+16;P2180;99.8896036842386;{"indicator": "BUDGET_EXEC_PCT_PLAN", "unit": "PCT", "region": "0", "BUDGET_LEVEL": "LOCAL", "BUDGET_ITEM": "II/07/2/512/007/015", "period": ["2026-10-01", "2026-10-01"]}
+17;N619;3660545.80658;{"indicator": "BUDGET_UNPAID", "unit": "KZT_THS", "region": "0", "BUDGET_LEVEL": "REPUBLICAN", "BUDGET_ITEM": "II/03/4/502", "period": ["2025-10-01", "2025-10-01"]}
+38;Q307;96885.1;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:M", "period": ["2024-01-01", "2024-09-30"]}
+51;K62;1.13;{"indicator": "SHADOW_SHARE_GDP", "unit": "PCT", "region": "75", "activity": "OKED:G", "SHADOW_TYPE": "TOTAL", "period": ["2022-01-01", "2022-12-31"]}
+2;CD32;895.9091;{"indicator": "BOP", "unit": "USD_MLN", "region": "0", "BOP_ITEM": "BFDA_BP6_USD", "period": ["2015-10-01", "2015-12-31"]}
+3;BO36;-1783.03432516704;{"indicator": "BOP", "unit": "USD_MLN", "region": "0", "BOP_ITEM": "BFRA_BP6_USD", "period": ["2017-10-01", "2017-12-31"]}
+4;BO28;17210.1186648508;{"indicator": "BOP", "unit": "USD_MLN", "region": "0", "BOP_ITEM": "BXGCAR_BP6_USD", "period": ["2017-10-01", "2017-12-31"]}
+4;C21;79.1292076595179;{"indicator": "BOP_PCT_GDP", "unit": "PCT", "region": "0", "BOP_ITEM": "BXGMOS_BMGMOS_OE_BP6_GDP_USD", "period": ["2005-01-01", "2005-12-31"]}
+5;AY19;-1716.45301157158;{"indicator": "PRIVATE_FIN_FLOW", "unit": "USD_MLN", "region": "0", "SNA_SECTOR": "OTHER", "BALANCE_SIDE": "ASSETS", "period": ["2020-01-01", "2020-03-31"]}
+7;N23;18.7610178948514;{"indicator": "LOAN_RATE", "unit": "PCT", "region": "0", "BORROWER": "LARGE", "CURRENCY": "NATIONAL", "period": ["2026-07-01", "2026-07-31"]}
+8;V17;68713.08009773;{"indicator": "LOAN_OVERDUE", "unit": "KZT_MLN", "region": "0", "BORROWER": "LARGE", "CURRENCY": "FOREIGN", "period": ["2026-07-01", "2026-07-01"]}
+9;AF48;4065.31270325;{"indicator": "LOAN_ISSUED", "unit": "KZT_MLN", "region": "61", "BORROWER": "HOUSEHOLDS", "LOAN_PURPOSE": "MORTGAGE", "period": ["2026-07-01", "2026-07-31"]}
+10;AP23;574693.117539861;{"indicator": "LOAN_BALANCE", "unit": "KZT_MLN", "region": "0", "BORROWER": "BUSINESS", "LOAN_PURPOSE": "CONSTRUCTION", "CURRENCY": "NATIONAL", "period": ["2026-07-01", "2026-07-01"]}
+11;O21;5.94999999947206;{"indicator": "LOAN_RATE", "unit": "PCT", "region": "0", "BORROWER": "BUSINESS", "LOAN_PURPOSE": "CONSTRUCTION", "CURRENCY": "FOREIGN", "period": ["2026-07-01", "2026-07-31"]}
+12;N67;5327.27830704;{"indicator": "LOAN_ISSUED", "unit": "KZT_MLN", "region": "0", "activity": "OKED:19", "BORROWER": "BUSINESS", "LOAN_TERM": "SHORT", "period": ["2026-07-01", "2026-07-31"]}
+13;I66;23850.76790946;{"indicator": "LOAN_BALANCE", "unit": "KZT_MLN", "region": "0", "activity": "OKED:19", "BORROWER": "BUSINESS", "LOAN_TERM": "SHORT", "period": ["2026-08-01", "2026-08-01"]}
+14;AR23;40445.19764933;{"indicator": "LOAN_ISSUED", "unit": "KZT_MLN", "region": "23", "BORROWER": "BUSINESS", "period": ["2026-07-01", "2026-07-31"]}
+15;AI50;733.27134706;{"indicator": "LOAN_OVERDUE", "unit": "KZT_MLN", "region": "61", "BORROWER": "LEGAL", "LOAN_TERM": "LONG", "CURRENCY": "NATIONAL", "period": ["2026-07-01", "2026-07-01"]}
+18;I269;4503725.317;{"indicator": "TRANSFER_OBLIGATIONS", "unit": "KZT_THS", "region": "35", "TRANSFER_GROUP": "DEVELOPMENT", "BUDGET_ITEM": "241/003/030/5943J03", "period": ["2026-10-01", "2026-10-01"]}
+19;N11;98.3;{"indicator": "GVA_IFO", "unit": "PCT", "region": "0", "activity": "AGG:RAW", "period": ["2020-01-01", "2020-12-31"]}
+20;M20;92.9;{"indicator": "GVA_IFO", "unit": "PCT", "region": "0", "activity": "OKED:492012", "period": ["2020-01-01", "2020-12-31"]}
+21;AO16;8762.4;{"indicator": "GVA_PER_WORKER", "unit": "KZT_THS", "region": "0", "activity": "OKED:H", "period": ["2019-01-01", "2019-12-31"]}
+22;N17;1.27;{"indicator": "SHADOW_SHARE_GDP", "unit": "PCT", "region": "0", "activity": "OKED:H", "SHADOW_TYPE": "TOTAL", "period": ["2023-01-01", "2023-12-31"]}
+23;F17;285.4;{"indicator": "GDP_DEFLATOR", "unit": "PCT", "region": "0", "activity": "OKONH:EDUCATION", "period": ["1995-01-01", "1995-12-31"]}
+24;G18;104.3;{"indicator": "GDP_DEFLATOR", "unit": "PCT", "region": "0", "activity": "OKED_OLD:I_COMMUNICATION", "period": ["2003-01-01", "2003-12-31"]}
+25;AQ19;4.7;{"indicator": "GDP_SHARE", "unit": "PCT", "region": "0", "activity": "OKED:M", "period": ["2020-01-01", "2020-06-30"]}
+26;V18;118.6;{"indicator": "LABOR_PROD_INDEX_2019", "unit": "PCT", "region": "0", "activity": "OKED:01", "period": ["2023-01-01", "2023-12-31"]}
+27;W22;157.1;{"indicator": "LABOR_PROD_INDEX_2019", "unit": "PCT", "region": "0", "activity": "AGG:INFORMATION", "period": ["2024-01-01", "2024-03-31"]}
+28;AN16;1807552.3;{"indicator": "GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:K", "OWNERSHIP": "PRIVATE", "period": ["2019-01-01", "2019-12-31"]}
+29;AD15;82.1;{"indicator": "GVA_STRUCTURE", "unit": "PCT", "region": "0", "activity": "OKED:J", "OWNERSHIP": "PRIVATE", "period": ["2019-01-01", "2019-12-31"]}
+30;AW12;7683465.7;{"indicator": "GDP", "unit": "KZT_MLN", "region": "0", "GDP_USE": "GFCF", "GDP_VARIANT": "BASE", "period": ["2018-01-01", "2018-09-30"]}
+31;D7;-314041.3;{"indicator": "GDP", "unit": "KZT_MLN", "region": "0", "GDP_INCOME": "FISIM", "GDP_VARIANT": "BASE", "period": ["2010-01-01", "2010-09-30"]}
+32;W10;11634.2;{"indicator": "GDP_PER_CAPITA", "unit": "USD", "region": "0", "period": ["2011-01-01", "2011-12-31"]}
+33;AV12;19.3;{"indicator": "GDP_SHARE", "unit": "PCT", "region": "0", "GDP_USE": "GFCF", "GDP_VARIANT": "BASE", "period": ["2018-01-01", "2018-09-30"]}
+34;AV15;833441.4;{"indicator": "GRP", "unit": "KZT_MLN", "region": "43", "period": ["2019-01-01", "2019-06-30"]}
+57;AX11;105.9;{"indicator": "GDP_DEFLATOR", "unit": "PCT", "region": "0", "GDP_USE": "GCF", "GDP_VARIANT": "BASE", "period": ["2018-01-01", "2018-12-31"]}
+58;AP7;1269724.42334294;{"indicator": "GDP", "unit": "KZT_MLN", "region": "0", "GDP_INCOME": "NET_TAXES", "GDP_VARIANT": "Q_INCOME", "period": ["2020-01-01", "2020-03-31"]}
+59;AP59;620018.031757089;{"indicator": "GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:H", "GDP_INCOME": "PROFIT", "GDP_VARIANT": "Q_INCOME", "period": ["2020-01-01", "2020-03-31"]}
+61;AP12;827819.946156573;{"indicator": "GDP", "unit": "KZT_MLN", "region": "0", "GDP_USE": "INVENTORIES", "GDP_VARIANT": "Q_USE", "period": ["2020-01-01", "2020-03-31"]}
+62;AP18;393323.844004256;{"indicator": "GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:J", "GDP_VARIANT": "Q_PRODUCTION", "period": ["2019-10-01", "2019-12-31"]}
+63;AP18;1349561.9;{"indicator": "GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:J", "GDP_VARIANT": "Q_PRODUCTION", "period": ["2019-01-01", "2019-12-31"]}
+35;G89;70036.1;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED_OLD:G", "period": ["2005-01-01", "2005-12-31"]}
+36;H74;90768.7;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED_OLD:I", "period": ["2009-01-01", "2009-09-30"]}
+37;O271;13191.1;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:K", "period": ["2017-01-01", "2017-03-31"]}
+39;H81;105.9;{"indicator": "GVA_IFO", "unit": "PCT", "region": "35", "activity": "OKED_OLD:I", "period": ["2007-01-01", "2007-12-31"]}
+40;J74;90.4;{"indicator": "GVA_IFO", "unit": "PCT", "region": "35", "activity": "OKED:F", "period": ["2016-01-01", "2016-12-31"]}
+41;K86;103.8;{"indicator": "GVA_IFO", "unit": "PCT", "region": "35", "activity": "OKED:G", "period": ["2024-01-01", "2024-12-31"]}
+42;G74;11.42;{"indicator": "GVA_REGION_SHARE", "unit": "PCT", "region": "35", "activity": "OKED_OLD:G", "period": ["1996-01-01", "1996-12-31"]}
+43;G95;6.46;{"indicator": "GVA_REGION_SHARE", "unit": "PCT", "region": "39", "activity": "OKED_OLD:G", "period": ["2000-01-01", "2000-12-31"]}
+44;H78;5.74;{"indicator": "GVA_REGION_SHARE", "unit": "PCT", "region": "39", "activity": "OKED_OLD:I", "period": ["2008-01-01", "2008-06-30"]}
+45;L283;4.94;{"indicator": "GVA_REGION_SHARE", "unit": "PCT", "region": "39", "activity": "OKED:H", "period": ["2011-01-01", "2011-09-30"]}
+46;K323;2.95;{"indicator": "GVA_REGION_SHARE", "unit": "PCT", "region": "39", "activity": "OKED:G", "period": ["2020-01-01", "2020-12-31"]}
+47;AU15;1170.4;{"indicator": "GRP_PER_CAPITA", "unit": "USD", "region": "43", "period": ["2019-01-01", "2019-03-31"]}
+48;X174;2742.9;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:22", "period": ["2016-01-01", "2016-09-30"]}
+49;X305;10319.7;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:22", "period": ["2024-01-01", "2024-09-30"]}
+50;J15;0.54;{"indicator": "SHADOW_SHARE_GDP", "unit": "PCT", "region": "43", "SHADOW_TYPE": "TOTAL", "period": ["2020-01-01", "2020-12-31"]}
+52;AM202;3363.1;{"indicator": "GVA_PER_WORKER", "unit": "KZT_THS", "region": "47", "activity": "OKED:M", "period": ["2017-01-01", "2017-06-30"]}
+53;U15;111.436942365;{"indicator": "LABOR_PROD_INDEX_2019", "unit": "PCT", "region": "39", "period": ["2023-01-01", "2023-09-30"]}
+54;G15;3073851.3;{"indicator": "GRP", "unit": "KZT_MLN", "region": "43", "period": ["2024-01-01", "2024-12-31"]}
+55;P15;387802.9;{"indicator": "OUTPUT", "unit": "KZT_MLN", "region": "43", "activity": "OKED:L", "period": ["2024-01-01", "2024-12-31"]}
+56;Q15;101669.6;{"indicator": "OUTPUT", "unit": "KZT_MLN", "region": "43", "activity": "OKED:M", "period": ["2025-01-01", "2025-12-31"]}
+64;U232;16098.9515836802;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:K", "GDP_VARIANT": "Q_REGIONAL", "period": ["2023-04-01", "2023-06-30"]}
+65;U232;29638.910424693;{"indicator": "GVA", "unit": "KZT_MLN", "region": "35", "activity": "OKED:K", "GDP_VARIANT": "Q_REGIONAL", "period": ["2023-01-01", "2023-06-30"]}
+78;L109;5.307465;{"indicator": "QUASI_GVA", "unit": "KZT_MLN", "region": "43", "activity": "OKED:L", "period": ["2021-01-01", "2021-12-31"]}
+79;G15;0.17242883109873;{"indicator": "QUASI_SHARE_GDP", "unit": "PCT", "region": "43", "period": ["2022-01-01", "2022-12-31"]}
+80;Q16;4363.260664;{"indicator": "QUASI_GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:I", "ENTERPRISE_SIZE": "LARGE", "period": ["2022-01-01", "2022-12-31"]}
+81;G7;14.2055066158738;{"indicator": "QUASI_SHARE_GDP", "unit": "PCT", "region": "0", "period": ["2022-01-01", "2022-12-31"]}
+84;BI147;104.3;{"indicator": "KEI_IFO", "unit": "PCT", "region": "35", "activity": "OKED:D", "period": ["2025-01-01", "2025-11-30"]}
+85;AP16;103.7;{"indicator": "KEI_IFO", "unit": "PCT", "region": "39", "period": ["2024-01-01", "2024-04-30"]}
+86;D44;60022.3;{"indicator": "KEI_VALUE", "unit": "KZT_BLN", "region": "0", "period": ["2023-01-01", "2023-08-31"]}
+66;C16;4422058;{"indicator": "SME_EMPLOYED", "unit": "PERSON", "region": "0", "period": ["2025-01-01", "2025-01-01"]}
+66;C22;81920046;{"indicator": "SME_OUTPUT", "unit": "KZT_MLN", "region": "0", "period": ["2024-01-01", "2024-12-31"]}
+67;E7;6.96000623760183;{"indicator": "SME_EMPLOYED_SHARE", "unit": "PCT", "region": "0", "SME_TYPE": "FARM", "period": ["2026-01-01", "2026-01-01"]}
+68;G32;92.4;{"indicator": "CONSUMED_INCOME_CASH_SHARE", "unit": "PCT", "region": "0", "LOCALITY": "RURAL", "period": ["2020-01-01", "2020-03-31"]}
+69;D34;0.5;{"indicator": "CONSUMED_INCOME_OWN_SHARE", "unit": "PCT", "region": "71", "period": ["2020-07-01", "2020-09-30"]}
+70;N8;21.98;{"indicator": "INCOME_SHARE", "unit": "PCT", "region": "0", "QUINTILE": "4", "period": ["2018-01-01", "2018-12-31"]}
+71;AA13;3797209;{"indicator": "CONSUMER_SPENDING", "unit": "KZT", "region": "33", "period": ["2025-01-01", "2025-12-31"]}
+72;F24;100684.4;{"indicator": "FIN_ASSETS", "unit": "KZT_MLN", "region": "0", "SNA_SECTOR": "S14", "FIN_INSTRUMENT": "AF8", "BALANCE_SIDE": "LIABILITIES", "period": ["2023-12-31", "2023-12-31"]}
+73;P35;31.4;{"indicator": "CREATIVE_GVA", "unit": "KZT_MLN", "region": "47", "activity": "OKED:74200", "period": ["2021-01-01", "2021-12-31"]}
+74;O37;14.7;{"indicator": "CREATIVE_GVA", "unit": "KZT_MLN", "region": "43", "activity": "OKED:32200", "period": ["2025-01-01", "2025-12-31"]}
+75;AM205;1108766.8;{"indicator": "INTERMEDIATE_CONSUMPTION", "unit": "KZT_MLN", "region": "0", "activity": "OKED:K", "SNA_SECTOR": "S1", "period": ["2018-01-01", "2018-12-31"]}
+76;AC15;84445336.5151469;{"indicator": "SUPPLY_PRODUCT_TAXES", "unit": "KZT_THS", "region": "0", "PRODUCT": "H", "period": ["2017-01-01", "2017-12-31"]}
+77;AH16;702201687.654554;{"indicator": "USE_FINAL_DEMAND", "unit": "KZT_THS", "region": "0", "PRODUCT": "I", "period": ["2017-01-01", "2017-12-31"]}
+82;P17;4.1;{"indicator": "TOURISM_INBOUND_SHARE", "unit": "PCT", "region": "0", "GDP_USE": "EXPORT", "period": ["2016-01-01", "2016-12-31"]}
+83;K8;61114519.2;{"indicator": "GROSS_DISPOSABLE_INCOME", "unit": "KZT_MLN", "region": "0", "period": ["2019-01-01", "2019-12-31"]}
+87;D30;197772.4;{"indicator": "GVA", "unit": "KZT_MLN", "region": "0", "activity": "OKED:H", "GDP_INCOME": "OTHER_TAXES", "GDP_VARIANT": "EXPERIMENTAL", "period": ["2024-01-01", "2024-12-31"]}
+88;I28;138402.6;{"indicator": "NET_PRODUCT_TAX", "unit": "KZT_MLN", "region": "35", "GDP_VARIANT": "EXPERIMENTAL", "period": ["2024-01-01", "2024-12-31"]}
+89;D25;417039;{"indicator": "SME_REGISTERED", "unit": "COUNT", "region": "75", "period": ["2025-01-01", "2025-01-01"]}
+90;G15;160790;{"indicator": "SME_EMPLOYED", "unit": "PERSON", "region": "0", "activity": "OKED:I", "period": ["2025-01-01", "2025-01-01"]}
+91;D16;1451894.44717725;{"indicator": "SME_GVA", "unit": "KZT_MLN", "region": "39", "period": ["2024-01-01", "2024-12-31"]}
+92;D4;32.7;{"indicator": "SME_GDP_SHARE", "unit": "PCT", "region": "0", "ENTERPRISE_SIZE": "SMALL", "period": ["2024-01-01", "2024-12-31"]}

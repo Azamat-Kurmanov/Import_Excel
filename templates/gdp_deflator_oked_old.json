@@ -1,0 +1,102 @@
+{
+  "code": "gdp_deflator_oked_old",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Дефлятор ВВП методом производства",
+      "ОКЭД"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP_DEFLATOR",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "scheme": [
+              "OKED_OLD",
+              "AGG"
+            ]
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт": {
+            "activity": null,
+            "GDP_VARIANT": "BASE"
+          },
+          "Итого по отраслям": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "INDUSTRIES"
+          },
+          "Всего по отраслям": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "INDUSTRIES"
+          },
+          "Косвенно-измеряемые услуги финансового посредничества": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "FISIM"
+          },
+          "Валовая добавленная стоимость": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "GVA"
+          },
+          "Чистые налоги на продукты и импорт": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "NET_TAXES"
+          },
+          "Чистые налоги на продукты": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "NET_TAXES"
+          },
+          "Налоги на продукты и импорт": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "TAXES"
+          },
+          "Налоги на продукты": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "TAXES"
+          },
+          "Субсидии на продукты и импорт": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "SUBSIDIES"
+          },
+          "Субсидии на продукты": {
+            "activity": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "SUBSIDIES"
+          }
+        }
+      }
+    ]
+  }
+}

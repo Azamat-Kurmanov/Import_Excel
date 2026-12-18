@@ -1,0 +1,66 @@
+{
+  "code": "grp_quarterly_regions",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовая добавленная стоимость по отраслям экономики в текущих ценах в разрезе регионов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "GDP_VARIANT": "Q_REGIONAL"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "D",
+        "ignore": "секция .*",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "carry": true
+          },
+          {
+            "axis": "activity",
+            "col": "C"
+          }
+        ],
+        "labels": {
+          "Валовая добавленная стоимость": {
+            "activity": null
+          },
+          "Чистые налоги на продукты и импорт": {
+            "indicator": "NET_PRODUCT_TAX",
+            "activity": null
+          },
+          "Валовой региональный продукт": {
+            "indicator": "GRP",
+            "activity": null
+          },
+          "Валовой внутренний продукт": {
+            "indicator": "GDP",
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

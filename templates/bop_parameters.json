@@ -1,0 +1,114 @@
+{
+  "code": "bop_parameters",
+  "source": "NBK",
+  "priority": 20,
+  "signature": {
+    "all": [
+      "Абсолютные и относительные параметры платежного баланса"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "BOP",
+      "unit": "USD_MLN",
+      "region": "0"
+    },
+    "stop": "1 для расчета",
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "col_labels": {
+          "всего": {}
+        },
+        "rows": [
+          {
+            "axis": "BOP_ITEM",
+            "col": "B",
+            "by": "code",
+            "name_col": "A"
+          }
+        ],
+        "labels": {
+          "в % к ВВП": {
+            "unit": "PCT",
+            "indicator": "BOP_PCT_GDP"
+          },
+          "в % к CAR": {
+            "unit": "PCT",
+            "indicator": "BOP_PCT_CAR"
+          },
+          "в месяцах импорта товаров и услуг": {
+            "unit": "MONTHS"
+          },
+          "в месяцах к CAP": {
+            "unit": "MONTHS"
+          },
+          "ВВП в млрд. тенге": {
+            "unit": "KZT_BLN"
+          },
+          "Экспорт товаров и услуг": {
+            "BOP_ITEM": "BXG_BXS_BP6_USD"
+          },
+          "Импорт товаров и услуг": {
+            "BOP_ITEM": "BMG_BMS_BP6_USD"
+          },
+          "Внешнеторговый оборот (по методологии ПБ)": {
+            "BOP_ITEM": "BXG_BMG_T_BP6_USD"
+          },
+          "Внешнеторговый оборот (официальная статистика)": {
+            "BOP_ITEM": "BXGMOS_BMGMOS_T_BP6_USD"
+          },
+          "Открытость экономики в % к ВВП (по методологии ПБ )": {
+            "BOP_ITEM": "BXG_BMG_OE_BP6_GDP_USD",
+            "unit": "PCT",
+            "indicator": "BOP_PCT_GDP"
+          },
+          "Открытость экономики в % к ВВП (по официальной статистике )": {
+            "BOP_ITEM": "BXGMOS_BMGMOS_OE_BP6_GDP_USD",
+            "unit": "PCT",
+            "indicator": "BOP_PCT_GDP"
+          },
+          "BXG_BXS_BP6_GDP_USD": {
+            "BOP_ITEM": "BXG_BXS_BP6_USD"
+          },
+          "BMG_ BMS_BP6_USD": {
+            "BOP_ITEM": "BXG_BXS_BP6_GDP_USD"
+          },
+          "BMG_ BMS_BP6_GDP_USD": {
+            "BOP_ITEM": "BMG_BMS_BP6_USD"
+          },
+          "BXG_ BMG_T_BP6_USD": {
+            "BOP_ITEM": "BMG_BMS_BP6_GDP_USD"
+          },
+          "BXGMOS_BMGMOS_T_BP6_USD": {
+            "BOP_ITEM": "BXG_BMG_T_BP6_USD"
+          },
+          "BXG_ BMG_OE_BP6_GDP_USD": {
+            "BOP_ITEM": "BXGMOS_BMGMOS_T_BP6_USD"
+          },
+          "BXGMOS_ BMGMOS_OE_BP6_GDP_USD": {
+            "BOP_ITEM": "BXG_BMG_OE_BP6_GDP_USD"
+          },
+          "BIP_BIS_BP6_USD": {
+            "BOP_ITEM": "BXGMOS_BMGMOS_OE_BP6_GDP_USD"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "code": "oil_gas_sectors",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовая добавленная стоимость и индексы физического объема по секторам"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "D",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "carry": true
+          },
+          {
+            "axis": "unit",
+            "col": "C"
+          }
+        ],
+        "labels": {
+          "ВДС": {
+            "indicator": "GVA"
+          },
+          "ИФО ВДС": {
+            "indicator": "GVA_IFO"
+          },
+          "доля в ВВП": {
+            "indicator": "GDP_SHARE"
+          },
+          "в % к прошлому году": {
+            "unit": "PCT"
+          }
+        }
+      }
+    ]
+  }
+}

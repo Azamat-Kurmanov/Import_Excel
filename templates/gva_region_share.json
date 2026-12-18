@@ -1,0 +1,66 @@
+{
+  "code": "gva_region_share",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Удельный вес ВДС регионов в ВДС республики по отраслям",
+      "Информация и связь"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_REGION_SHARE",
+      "unit": "PCT"
+    },
+    "stop": "1\\) .*",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "activity",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "col_labels": {
+          "Всего": {
+            "activity": null
+          },
+          "КИУФП": {
+            "GDP_PRODUCTION": "FISIM",
+            "activity": null
+          },
+          "Чистые налоги на продукты и импорт": {
+            "GDP_PRODUCTION": "NET_TAXES",
+            "activity": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code",
+            "carry": true
+          },
+          {
+            "axis": "region",
+            "col": "B",
+            "carry": true
+          },
+          {
+            "axis": "period",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

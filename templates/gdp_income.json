@@ -1,0 +1,48 @@
+{
+  "code": "gdp_income",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "111307 Валовой внутренний продукт методом доходов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "BASE"
+    },
+    "stop": "1\\) расчеты",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "GDP_INCOME",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт": {
+            "GDP_INCOME": null
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "code": "grp_per_capita_regions",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовой региональный продукт на душу населения"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GRP_PER_CAPITA",
+      "unit": "USD"
+    },
+    "stop": "рассчитано по среднему",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

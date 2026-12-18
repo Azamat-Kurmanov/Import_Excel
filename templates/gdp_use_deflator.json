@@ -1,0 +1,49 @@
+{
+  "code": "gdp_use_deflator",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Дефлятор ВВП методом конечного использования"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP_DEFLATOR",
+      "unit": "PCT",
+      "region": "0",
+      "GDP_VARIANT": "BASE"
+    },
+    "stop": "1\\) методом производства",
+    "blocks": [
+      {
+        "header_rows": [
+          4
+        ],
+        "first_row": 5,
+        "first_col": "C",
+        "ignore": "\\d{4,}",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "GDP_USE",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт": {
+            "GDP_USE": null
+          }
+        }
+      }
+    ]
+  }
+}

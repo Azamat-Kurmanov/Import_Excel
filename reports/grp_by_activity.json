@@ -1,0 +1,16 @@
+{
+  "code": "grp_by_activity",
+  "name": "Валовой региональный продукт и ВДС по видам деятельности, млн тенге",
+  "definition": {
+    "filters": {
+      "indicator": ["GRP", "GVA", "NET_PRODUCT_TAX"], "unit": "KZT_MLN", "source": "BNS",
+      "activity": [null, "OKED:A", "AGG:INDUSTRY", "OKED:B", "OKED:C", "OKED:D", "OKED:E", "OKED:F", "OKED:G", "OKED:H",
+                   "OKED:I", "OKED:J", "OKED:K", "OKED:L", "OKED:M", "OKED:N", "OKED:O", "OKED:P", "OKED:Q", "OKED:R", "OKED:S", "OKED:T"],
+      "GDP_VARIANT": null, "OWNERSHIP": null, "GDP_INCOME": null, "GDP_PRODUCTION": null, "SNA_SECTOR": null
+    },
+    "exclude": [{"indicator": "GVA", "activity": null}],
+    "rows": [{"axis": "region"}, {"axis": "period", "grain": "ytd", "from": "2018"}],
+    "columns": [{"axis": "indicator"}, {"axis": "activity"}],
+    "decimals": 1
+  }
+}

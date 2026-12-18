@@ -1,0 +1,70 @@
+{
+  "code": "gdp_per_capita",
+  "source": "BNS",
+  "priority": 120,
+  "signature": {
+    "all": [
+      "Валовой внутренний продукт на душу населения",
+      "Курс доллара"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт в текущих ценах, млн теңге": {
+            "indicator": "GDP",
+            "unit": "KZT_MLN",
+            "GDP_VARIANT": "BASE"
+          },
+          "Курс доллара, теңге за 1 доллар США": {
+            "indicator": "EXCHANGE_RATE",
+            "unit": "KZT_PER_USD"
+          },
+          "Валовой внутренний продукт в текущих ценах, млн долларов США": {
+            "indicator": "GDP",
+            "unit": "USD_MLN",
+            "GDP_VARIANT": "BASE"
+          },
+          "Среднегодовая численность населения, человек": {
+            "indicator": "POPULATION_AVG",
+            "unit": "PERSON"
+          },
+          "Валовой внутренний продукт на душу населения, теңге": {
+            "indicator": "GDP_PER_CAPITA",
+            "unit": "KZT"
+          },
+          "Валовой внутренний продукт на душу населения, доллары США": {
+            "indicator": "GDP_PER_CAPITA",
+            "unit": "USD"
+          },
+          "ИФО Валового внутреннего продукта на душу населения, в % к предыдущему году": {
+            "indicator": "GDP_PER_CAPITA_IFO",
+            "unit": "PCT"
+          },
+          "Дефлятор Валового внутреннего продукта на душу населения, в % к предыдущему году": {
+            "indicator": "GDP_PER_CAPITA_DEFLATOR",
+            "unit": "PCT"
+          }
+        }
+      }
+    ]
+  }
+}

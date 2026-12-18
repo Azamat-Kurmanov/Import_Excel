@@ -1,0 +1,59 @@
+{
+  "code": "shadow_activity",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Доля ненаблюдаемой экономики в Валовом внутреннем продукте",
+      "Производство товаров"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "SHADOW_SHARE_GDP",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "stop": "\\* ввп за",
+    "blocks": [
+      {
+        "header_rows": [
+          5,
+          6,
+          7
+        ],
+        "first_row": 8,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "col_labels": {
+          "Ненаблюдаемая экономика": {
+            "SHADOW_TYPE": "TOTAL"
+          },
+          "в том числе": {},
+          "Незаконная": {
+            "SHADOW_TYPE": "ILLEGAL"
+          }
+        },
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого по отраслям": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

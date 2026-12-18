@@ -1,0 +1,127 @@
+{
+  "code": "loans_objects_balance",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Кредиты банковского сектора в разрезе объектов кредитования"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_BALANCE",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "stop": "\\* с учетом",
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5,
+          6
+        ],
+        "first_row": 8,
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "в т.ч. по выданным на|из общего объема.*|справочно|по срокам|по видам валют",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          },
+          {
+            "axis": "LOAN_TERM",
+            "rows": [
+              6
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              6
+            ]
+          }
+        ],
+        "col_labels": {
+          "всего": {
+            "LOAN_TERM": null,
+            "CURRENCY": null
+          },
+          "удельный вес, %": {
+            "LOAN_TERM": null,
+            "CURRENCY": null,
+            "indicator": "LOAN_SHARE",
+            "unit": "SHARE"
+          }
+        },
+        "labels": {
+          "Задолженность по кредитам, всего": {
+            "BORROWER": null,
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "по кредитам субъектам предпринимательства (включая ИП)": {
+            "BORROWER": "BUSINESS",
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "по кредитам населению": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": null,
+            "COLLATERAL": null
+          },
+          "Задолженность по кредитам населению на потребительские цели (иные, чем приобретение автотранспорта)": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "TOTAL"
+          },
+          "Задолженость по кредитам населению на потребительские цели (иные, чем приобретение автотранспорта)": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "TOTAL"
+          },
+          "приобретение оборотных средств": {
+            "LOAN_PURPOSE": "WORKING_CAPITAL"
+          },
+          "приобретение основных фондов": {
+            "LOAN_PURPOSE": "FIXED_ASSETS"
+          },
+          "строительство, реконструкцию и приобретение недвижимости": {
+            "LOAN_PURPOSE": "CONSTRUCTION"
+          },
+          "инвестиции и приобретение ценных бумаг": {
+            "LOAN_PURPOSE": "INVESTMENT"
+          },
+          "приобретение автотранспорта": {
+            "LOAN_PURPOSE": "CAR"
+          },
+          "иные потребительские цели": {
+            "LOAN_PURPOSE": "OTHER_CONSUMER"
+          },
+          "прочие цели": {
+            "LOAN_PURPOSE": "OTHER_OBJECT"
+          },
+          "Кредиты с обеспечением": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "SECURED"
+          },
+          "Беззалоговые кредиты": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "UNSECURED"
+          },
+          "из них беспроцентные кредиты, не включая кредитные карты": {
+            "BORROWER": "HOUSEHOLDS",
+            "LOAN_PURPOSE": "OTHER_CONSUMER",
+            "COLLATERAL": "INTEREST_FREE"
+          }
+        }
+      }
+    ]
+  }
+}

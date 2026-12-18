@@ -1,0 +1,121 @@
+{
+  "code": "sme_main",
+  "source": "BNS",
+  "priority": 90,
+  "signature": {
+    "all": [
+      "Зарегистрированные субъекты малого и среднего предпринимательства, единиц"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "в том числе",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "labels": {
+          "Зарегистрированные субъекты малого и среднего предпринимательства, единиц": {
+            "indicator": "SME_REGISTERED",
+            "unit": "COUNT",
+            "SME_TYPE": null,
+            "ENTERPRISE_SIZE": null,
+            "previous_year": null
+          },
+          "Действующие субъекты малого и среднего предпринимательства, единиц": {
+            "indicator": "SME_ACTIVE",
+            "unit": "COUNT",
+            "SME_TYPE": null,
+            "ENTERPRISE_SIZE": null,
+            "previous_year": null
+          },
+          "Численность занятых в малом и среднем предпринимательстве, человек": {
+            "indicator": "SME_EMPLOYED",
+            "unit": "PERSON",
+            "SME_TYPE": null,
+            "ENTERPRISE_SIZE": null,
+            "previous_year": null
+          },
+          "Выпуск продукции субъектами малого и среднего предпринимательства, млн. тенге": {
+            "indicator": "SME_OUTPUT",
+            "unit": "KZT_MLN",
+            "SME_TYPE": null,
+            "ENTERPRISE_SIZE": null,
+            "previous_year": true
+          },
+          "предприятия малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "на предприятиях малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "предприятиями малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "юридические лица малого предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "предприятия среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "на предприятиях среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "предприятиями среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "юридические лица среднего предпринимательства": {
+            "SME_TYPE": "LEGAL",
+            "ENTERPRISE_SIZE": "MEDIUM"
+          },
+          "индивидуальные предприниматели": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "у индивидуальных предпринимателей": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "индивидуальными предпринимателями": {
+            "SME_TYPE": "SOLE_TRADER",
+            "ENTERPRISE_SIZE": null
+          },
+          "крестьянские или фермерские хозяйства": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          },
+          "в крестьянских или фермерских хозяйствах": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          },
+          "крестьянскими или фермерскими хозяйствами": {
+            "SME_TYPE": "FARM",
+            "ENTERPRISE_SIZE": null
+          }
+        }
+      }
+    ]
+  }
+}

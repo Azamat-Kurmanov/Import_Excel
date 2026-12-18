@@ -1,0 +1,55 @@
+{
+  "code": "gdp_use_quarterly",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Валовой внутренний продукт методом конечного использования в текущих ценах, млн"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "Q_USE"
+    },
+    "stop": "\\* по предварительным",
+    "blocks": [
+      {
+        "header_rows": [
+          2,
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "ignore": null,
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              2,
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "GDP_USE",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт методом конечного использования": {
+            "GDP_USE": null
+          },
+          "Валовой внутренний продукт методом производства": {
+            "GDP_USE": null,
+            "GDP_VARIANT": "Q_PRODUCTION"
+          }
+        }
+      }
+    ]
+  }
+}

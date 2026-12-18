@@ -1,0 +1,41 @@
+{
+  "code": "income_quintiles",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Доля доходов населения по 20-процентным"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "INCOME_SHARE",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          4
+        ],
+        "first_row": 5,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "QUINTILE",
+            "col": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

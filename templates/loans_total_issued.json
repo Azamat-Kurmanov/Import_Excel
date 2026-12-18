@@ -1,0 +1,28 @@
+{
+  "code": "loans_total_issued",
+  "source": "NBK",
+  "signature": {"all": ["Кредиты, выданные банковским сектором экономике", "за период"]},
+  "rules": {
+    "constants": {"source": "NBK", "indicator": "LOAN_ISSUED", "unit": "KZT_MLN", "region": "0"},
+    "stop": "банковский сектор включает",
+    "blocks": [{
+      "header_rows": [4, 5, 6], "first_row": 7, "first_col": "B",
+      "mode": "sticky",
+      "ignore": "в том числе.*|из общей суммы кредитов.*",
+      "cols": [{"axis": "period", "rows": [4]}, {"axis": "CURRENCY", "rows": [6]}],
+      "col_labels": {"всего за месяц": {"CURRENCY": null}},
+      "rows": [{"axis": "LOAN_TERM", "col": "A", "carry": true}],
+      "labels": {
+        "Всего кредиты выданные": {"BORROWER": null, "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "кредиты, выданные субъектам предпринимательства": {"BORROWER": "BUSINESS", "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "субъектам малого предпринимательства": {"BORROWER": "SMALL", "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "субъектам среднего предпринимательства": {"BORROWER": "MEDIUM", "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "субъектам крупного предпринимательства": {"BORROWER": "LARGE", "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "кредиты, выданные населению": {"BORROWER": "HOUSEHOLDS", "LOAN_TERM": null, "LOAN_PURPOSE": null},
+        "выдано ипотечных займов": {"BORROWER": "HOUSEHOLDS", "LOAN_TERM": null, "LOAN_PURPOSE": "MORTGAGE"},
+        "выдано на потребительские цели": {"BORROWER": "HOUSEHOLDS", "LOAN_TERM": null, "LOAN_PURPOSE": "CONSUMER"},
+        "выдано на прочие цели": {"BORROWER": "HOUSEHOLDS", "LOAN_TERM": null, "LOAN_PURPOSE": "OTHER"}
+      }
+    }]
+  }
+}

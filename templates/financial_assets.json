@@ -1,0 +1,77 @@
+{
+  "code": "financial_assets",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Финансовые активы Республики Казахстан"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "FIN_ASSETS",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "year_end": true
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "C",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "SNA_SECTOR",
+            "rows": [
+              5
+            ],
+            "by": "code"
+          }
+        ],
+        "col_labels": {
+          "Сектор нефинансовых корпораций": {},
+          "Сектор финансовых корпораций": {},
+          "Сектор государст-венного управления": {},
+          "Сектор домашних хозяйств": {},
+          "Сектор НКОДХ": {},
+          "Остальной мир": {}
+        },
+        "rows": [
+          {
+            "axis": "FIN_INSTRUMENT",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "period",
+            "col": "A",
+            "carry": true
+          },
+          {
+            "axis": "FIN_INSTRUMENT",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Активы": {
+            "BALANCE_SIDE": "ASSETS",
+            "FIN_INSTRUMENT": null
+          },
+          "Обязательства": {
+            "BALANCE_SIDE": "LIABILITIES",
+            "FIN_INSTRUMENT": null
+          },
+          "Чистые финансовык активы": {
+            "BALANCE_SIDE": "NET",
+            "FIN_INSTRUMENT": null
+          }
+        }
+      }
+    ]
+  }
+}

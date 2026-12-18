@@ -1,0 +1,70 @@
+{
+  "code": "loans_activity_balance",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Кредиты банковского сектора субъектам предпринимательства по видам экономической деятельности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_BALANCE",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "BORROWER": "BUSINESS"
+    },
+    "stop": "\\* с учетом",
+    "blocks": [
+      {
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "из них.*|в том числе",
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "carry": true
+          }
+        ],
+        "labels": {
+          "Всего кредиты субъектам предпринимательства": {
+            "LOAN_TERM": null,
+            "activity": null
+          },
+          "Краткосрочные кредиты субъектам предпринимательства": {
+            "LOAN_TERM": "SHORT",
+            "activity": null
+          },
+          "Долгосрочные кредиты субъектам предпринимательства": {
+            "LOAN_TERM": "LONG",
+            "activity": null
+          },
+          "1. Горнодобывающая промышленность и разработка карьеров": {
+            "activity": "OKED:B"
+          },
+          "2. Обрабатывающая промышленность": {
+            "activity": "OKED:C"
+          },
+          "3. Прочие отрасли промышленности": {
+            "activity": "AGG:OTHER_INDUSTRY"
+          }
+        },
+        "header_rows": [
+          4
+        ],
+        "first_row": 5,
+        "skip": "\\d\\d\\.\\d\\d\\.\\d\\d",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

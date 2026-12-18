@@ -1,0 +1,180 @@
+{
+  "code": "private_fin_flows",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Финансовые операции частного сектора"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "unit": "USD_MLN",
+      "region": "0"
+    },
+    "stop": "1 частный сектор",
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "финансовые операции частного сектора"
+        },
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4,
+              5
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "FIN_INSTRUMENT",
+            "col": "A",
+            "carry": true
+          }
+        ],
+        "labels": {
+          "Финансовые операции частного сектора, всего": {
+            "indicator": "PRIVATE_FIN_FLOW",
+            "SNA_SECTOR": "PRIVATE",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "Банки": {
+            "SNA_SECTOR": "BANKS",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "Другие сектора": {
+            "SNA_SECTOR": "OTHER",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "изменение активов (\"-\" - рост, \"+\" - снижение)": {
+            "BALANCE_SIDE": "ASSETS",
+            "FIN_INSTRUMENT": null
+          },
+          "изменение обязательств (\"+\" - рост, \"-\" - снижение)": {
+            "BALANCE_SIDE": "LIABILITIES",
+            "FIN_INSTRUMENT": null
+          },
+          "ошибки и пропуски": {
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": "ERRORS"
+          },
+          "Финансовый счет ПБ (без резервных активов) с противоположным знаком (\"+\" - нетто-приток, \"-\" - нетто-отток)": {
+            "indicator": "FIN_ACCOUNT_REVERSED",
+            "SNA_SECTOR": null,
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "в т.ч. операции государственного сектора (Правительство РК и Национальный Банк РК)": {
+            "SNA_SECTOR": "PUBLIC",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "изменение активов (включая активы Национального Фонда Казахстана, \"-\" - рост, \"+\" - снижение)": {
+            "BALANCE_SIDE": "ASSETS",
+            "FIN_INSTRUMENT": null
+          },
+          "Изменение резервных активов по данным ПБ с противоположным знаком (\"-\" - рост, \"+\" - снижение)": {
+            "indicator": "RESERVE_ASSETS_REVERSED",
+            "SNA_SECTOR": null,
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          }
+        }
+      },
+      {
+        "start": {
+          "col": "A",
+          "regex": "справочно"
+        },
+        "header_rows": [
+          1,
+          2
+        ],
+        "first_row": 3,
+        "first_col": "B",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              1,
+              2
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "FIN_INSTRUMENT",
+            "col": "A",
+            "carry": true
+          }
+        ],
+        "labels": {
+          "Финансовые операции частного сектора, всего": {
+            "indicator": "PRIVATE_FIN_FLOW",
+            "SNA_SECTOR": "PRIVATE",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "Банки": {
+            "SNA_SECTOR": "BANKS",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "Другие сектора": {
+            "SNA_SECTOR": "OTHER",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "изменение активов (\"-\" - рост, \"+\" - снижение)": {
+            "BALANCE_SIDE": "ASSETS",
+            "FIN_INSTRUMENT": null
+          },
+          "изменение обязательств (\"+\" - рост, \"-\" - снижение)": {
+            "BALANCE_SIDE": "LIABILITIES",
+            "FIN_INSTRUMENT": null
+          },
+          "ошибки и пропуски": {
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": "ERRORS"
+          },
+          "Финансовый счет ПБ (без резервных активов) с противоположным знаком (\"+\" - нетто-приток, \"-\" - нетто-отток)": {
+            "indicator": "FIN_ACCOUNT_REVERSED",
+            "SNA_SECTOR": null,
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "в т.ч. операции государственного сектора (Правительство РК и Национальный Банк РК)": {
+            "SNA_SECTOR": "PUBLIC",
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          },
+          "изменение активов (включая активы Национального Фонда Казахстана, \"-\" - рост, \"+\" - снижение)": {
+            "BALANCE_SIDE": "ASSETS",
+            "FIN_INSTRUMENT": null
+          },
+          "Изменение резервных активов по данным ПБ с противоположным знаком (\"-\" - рост, \"+\" - снижение)": {
+            "indicator": "RESERVE_ASSETS_REVERSED",
+            "SNA_SECTOR": null,
+            "BALANCE_SIDE": null,
+            "FIN_INSTRUMENT": null
+          }
+        }
+      }
+    ]
+  }
+}

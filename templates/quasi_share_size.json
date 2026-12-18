@@ -1,0 +1,47 @@
+{
+  "code": "quasi_share_size",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Доля ВДС квазигосударственного сектора в ВВП в разрезе малых, средних и крупных предприятий"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "QUASI_SHARE_GDP",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "ignore": "\\d",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "ENTERPRISE_SIZE",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Всего": {
+            "ENTERPRISE_SIZE": null
+          }
+        }
+      }
+    ]
+  }
+}

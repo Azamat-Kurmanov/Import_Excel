@@ -1,0 +1,24 @@
+{
+  "code": "budget_execution",
+  "source": "MF",
+  "signature": {"all": ["Отчет об исполнении", "бюджета", "Коды бюджетной классификации"]},
+  "rules": {
+    "constants": {"source": "MF", "unit": "KZT_THS", "region": "0"},
+    "cells": [
+      {"cell": "A1", "labels": {
+        "Отчет об исполнении местного бюджета": {"BUDGET_LEVEL": "LOCAL"},
+        "Отчет об исполнении республиканского бюджета": {"BUDGET_LEVEL": "REPUBLICAN"}}},
+      {"cell": "A2", "axis": "period"}
+    ],
+    "blocks": [{
+      "header_rows": [8], "first_row": 9, "first_col": "H",
+      "col_labels": {
+        "3": {"indicator": "BUDGET_APPROVED"}, "4": {"indicator": "BUDGET_REVISED"}, "5": {"indicator": "BUDGET_ADJUSTED"},
+        "6": {"indicator": "BUDGET_PLAN_PAYMENTS"}, "7": {"indicator": "BUDGET_PLAN_OBLIGATIONS"},
+        "8": {"indicator": "BUDGET_OBLIGATIONS"}, "9": {"indicator": "BUDGET_UNPAID"}, "10": {"indicator": "BUDGET_EXECUTED"},
+        "11": {"indicator": "BUDGET_EXEC_PCT_PLAN", "unit": "PCT"}, "12": {"indicator": "BUDGET_EXEC_PCT_YEAR", "unit": "PCT"}
+      },
+      "rows": [{"axis": "BUDGET_ITEM", "by": "path", "cols": ["A", "B", "C", "D", "E"], "name_col": "G", "section": true}]
+    }]
+  }
+}

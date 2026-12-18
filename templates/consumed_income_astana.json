@@ -1,0 +1,56 @@
+{
+  "code": "consumed_income_astana",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Доходы населения, использованные на потребление по городу Астана"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "71"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "col_labels": {
+          "Доход, использованный на потребление в среднем на душу в месяц, тенге": {
+            "indicator": "CONSUMED_INCOME",
+            "unit": "KZT"
+          },
+          "в % к доходу, использованному на потребление": {
+            "unit": "PCT"
+          },
+          "всего": {},
+          "городская местность": {
+            "LOCALITY": "URBAN"
+          },
+          "сельская местность": {
+            "LOCALITY": "RURAL"
+          },
+          "денежный доход, использованный на потребление": {
+            "indicator": "CONSUMED_INCOME_CASH_SHARE"
+          },
+          "стоимость потребления продукции, произведенной в личном хозяйстве и предоставленных в натуральном выражении дотаций и льгот": {
+            "indicator": "CONSUMED_INCOME_OWN_SHARE"
+          }
+        },
+        "rows": [
+          {
+            "axis": "period",
+            "col": "A",
+            "carry_year": true
+          }
+        ]
+      }
+    ]
+  }
+}

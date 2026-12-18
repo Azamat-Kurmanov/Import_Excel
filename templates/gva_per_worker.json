@@ -1,0 +1,48 @@
+{
+  "code": "gva_per_worker",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовая добавленная стоимость (ВДС) на одного занятого"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_PER_WORKER",
+      "unit": "KZT_THS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "В целом по экономике": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

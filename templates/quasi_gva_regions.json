@@ -1,0 +1,57 @@
+{
+  "code": "quasi_gva_regions",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "ВДС квазигосударственного сектора в разрезе регионов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "QUASI_GVA",
+      "unit": "KZT_MLN"
+    },
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "111219"
+        },
+        "cells": [
+          {
+            "cell": "B1",
+            "axis": "period",
+            "regex": "20\\d\\d год"
+          }
+        ],
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "ignore": "секция .*",
+        "cols": [
+          {
+            "axis": "region",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Валовая добавленная стоимость": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

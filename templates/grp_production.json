@@ -1,0 +1,60 @@
+{
+  "code": "grp_production",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Выпуск, промежуточное потребление и валовой региональный продукт"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "unit": "KZT_MLN"
+    },
+    "cells": [
+      {
+        "cell": "B1",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "col_labels": {
+          "Выпуск": {
+            "indicator": "OUTPUT"
+          },
+          "Промежуточное потребление": {
+            "indicator": "INTERMEDIATE_CONSUMPTION"
+          },
+          "Валовая добавленная стоимость": {
+            "indicator": "GVA"
+          },
+          "Чистые налоги на продукты и импорт": {
+            "indicator": "NET_PRODUCT_TAX"
+          },
+          "Валовой региональный продукт": {
+            "indicator": "GRP"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

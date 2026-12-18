@@ -1,0 +1,44 @@
+{
+  "code": "sme_gdp_share_size",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "субъекты малого предпринимательства",
+      "субъекты среднего предпринимательства"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "SME_GDP_SHARE",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "labels": {
+          "субъекты малого предпринимательства": {
+            "ENTERPRISE_SIZE": "SMALL"
+          },
+          "субъекты среднего предпринимательства": {
+            "ENTERPRISE_SIZE": "MEDIUM"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "code": "gva_ownership",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Валовая добавленная стоимость по формам собственности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          },
+          {
+            "axis": "OWNERSHIP",
+            "rows": [
+              5
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого по отраслям": {
+            "activity": null,
+            "GDP_PRODUCTION": "INDUSTRIES"
+          }
+        },
+        "col_labels": {
+          "ВДС": {
+            "OWNERSHIP": null
+          },
+          "в том числе по формам собственности": {}
+        }
+      }
+    ]
+  }
+}

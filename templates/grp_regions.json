@@ -1,0 +1,48 @@
+{
+  "code": "grp_regions",
+  "source": "BNS",
+  "priority": 90,
+  "signature": {
+    "all": [
+      "111208",
+      "Валовой региональный продукт",
+      "код КАТО"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GRP",
+      "unit": "KZT_MLN"
+    },
+    "stop": "1\\) расчеты",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A",
+            "by": "code"
+          },
+          {
+            "axis": "region",
+            "col": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

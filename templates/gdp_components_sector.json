@@ -1,0 +1,113 @@
+{
+  "code": "gdp_components_sector",
+  "source": "BNS",
+  "priority": 130,
+  "signature": {
+    "all": [
+      "Производство и образование доходов по видам экономической деятельности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "stop": "ответственный исполнители",
+    "blocks": [
+      {
+        "header_rows": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_row": 9,
+        "first_col": "C",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "SNA_SECTOR",
+            "rows": [
+              5
+            ],
+            "by": "code"
+          },
+          {
+            "axis": "GDP_INCOME",
+            "rows": [
+              8
+            ]
+          }
+        ],
+        "col_labels": {
+          "Сектор нефинансовых корпораций": {},
+          "Сектор финансовых корпораций": {},
+          "Сектор государственного управления": {},
+          "Сектор домашних хозяйств": {},
+          "Сектор НКОДХ": {},
+          "Экономика в целом": {},
+          "Выпуск в основных ценах": {
+            "indicator": "OUTPUT",
+            "GDP_INCOME": null
+          },
+          "Промежуточное потребление": {
+            "indicator": "INTERMEDIATE_CONSUMPTION",
+            "GDP_INCOME": null
+          },
+          "Валовая добавленная стоимость": {
+            "GDP_INCOME": null
+          },
+          "в том числе": {}
+        },
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "B",
+            "carry": true
+          },
+          {
+            "axis": "period",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Итого по отраслям": {
+            "activity": null,
+            "GDP_PRODUCTION": "INDUSTRIES"
+          },
+          "Косвенно-измеряемые услуги финансового посредничества": {
+            "activity": null,
+            "GDP_PRODUCTION": "FISIM"
+          },
+          "Валовая добавленная стоимость": {
+            "activity": null,
+            "GDP_PRODUCTION": null
+          },
+          "Налоги на продукты и импорт": {
+            "activity": null,
+            "indicator": "GDP",
+            "SNA_SECTOR": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "TAXES"
+          },
+          "Субсидии на продукты и импорт": {
+            "activity": null,
+            "indicator": "GDP",
+            "SNA_SECTOR": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": "SUBSIDIES"
+          },
+          "Валовой внутренний продукт": {
+            "activity": null,
+            "indicator": "GDP",
+            "SNA_SECTOR": null,
+            "GDP_VARIANT": "BASE",
+            "GDP_PRODUCTION": null
+          }
+        }
+      }
+    ]
+  }
+}

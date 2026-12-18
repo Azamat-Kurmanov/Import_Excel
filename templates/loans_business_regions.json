@@ -1,0 +1,90 @@
+{
+  "code": "loans_business_regions",
+  "source": "NBK",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Кредиты, выданные банковским сектором субъектам* предпринимательства"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_ISSUED",
+      "unit": "KZT_MLN",
+      "region": "0"
+    },
+    "stop": "\\* к субъектам",
+    "blocks": [
+      {
+        "header_rows": [
+          5,
+          6,
+          7
+        ],
+        "first_row": 8,
+        "first_col": "B",
+        "ignore": "по отраслям|по регионам",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              5
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              7
+            ]
+          }
+        ],
+        "col_labels": {
+          "всего": {
+            "BORROWER": "BUSINESS",
+            "CURRENCY": null
+          },
+          "субъектам малого предпринимательства": {
+            "BORROWER": "SMALL"
+          },
+          "субъектам среднего предпринимательства": {
+            "BORROWER": "MEDIUM"
+          },
+          "субъектам крупного предпринимательства": {
+            "BORROWER": "LARGE"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Всего по республике": {},
+          "промышленность": {
+            "activity": "AGG:INDUSTRY"
+          },
+          "сельское хозяйство": {
+            "activity": "OKED:A"
+          },
+          "строительство": {
+            "activity": "OKED:F"
+          },
+          "транспорт": {
+            "activity": "OKED:H"
+          },
+          "связь": {
+            "activity": "OKED:J"
+          },
+          "торговля": {
+            "activity": "OKED:G"
+          },
+          "другие отрасли": {
+            "activity": "AGG:NON_PRODUCTION"
+          }
+        }
+      }
+    ]
+  }
+}

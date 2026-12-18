@@ -1,0 +1,55 @@
+{
+  "code": "kei_country",
+  "source": "BNS",
+  "priority": 120,
+  "signature": {
+    "all": [
+      "Краткосрочный экономический индикатор по Республике Казахстан"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_row": 10,
+        "first_col": "C",
+        "skip_rows": [
+          9
+        ],
+        "col_labels": {
+          "В текущих ценах за чистый месяц, млрд.теңге": {
+            "indicator": "KEI_VALUE",
+            "unit": "KZT_BLN"
+          },
+          "В текущих ценах нарастающим итогом с начала года, млрд.теңге": {
+            "indicator": "KEI_VALUE",
+            "unit": "KZT_BLN",
+            "cumulative": true
+          },
+          "ИФО, период к соответствующему периоду прошлого года, %": {
+            "indicator": "KEI_IFO",
+            "unit": "PCT",
+            "cumulative": true
+          }
+        },
+        "rows": [
+          {
+            "axis": "period",
+            "col": "B",
+            "carry_year": true
+          }
+        ]
+      }
+    ]
+  }
+}

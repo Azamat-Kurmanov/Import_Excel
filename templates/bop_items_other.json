@@ -1,0 +1,49 @@
+{
+  "code": "bop_items_other",
+  "source": "NBK",
+  "priority": 20,
+  "signature": {
+    "all": [
+      "Платежный баланс Республики Казахстан"
+    ],
+    "any": [
+      "аналитическое представление",
+      "по секторам экономики резидентов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "BOP",
+      "unit": "USD_MLN",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4,
+              5
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "BOP_ITEM",
+            "col": "B",
+            "by": "code",
+            "name_col": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

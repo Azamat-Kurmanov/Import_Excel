@@ -1,0 +1,65 @@
+{
+  "code": "oil_gas_ifo",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Индекс физического объема валовой добавленной стоимости по секторам"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_IFO",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "ignore": "секция .*",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "by": "code",
+            "name_col": "B"
+          },
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "06 и 09": {
+            "activity": "OKED:06+09"
+          },
+          "Первичный сектор": {
+            "activity": "AGG:OIL_GAS_PRIMARY"
+          },
+          "Вторичный сектор": {
+            "activity": "AGG:OIL_GAS_SECONDARY"
+          },
+          "Третичный сектор": {
+            "activity": "AGG:OIL_GAS_TERTIARY"
+          },
+          "Прочие строительные работы (услуги)": {
+            "activity": "AGG:OIL_GAS_CONSTRUCTION"
+          }
+        }
+      }
+    ]
+  }
+}

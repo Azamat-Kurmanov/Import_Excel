@@ -1,0 +1,50 @@
+{
+  "code": "sme_gdp_share",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Доля МСП в ВВП (ВРП)"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS"
+    },
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "col_labels": {
+          "ВДС МСП, млн. тенге": {
+            "indicator": "SME_GVA",
+            "unit": "KZT_MLN"
+          },
+          "доля в ВВП (ВРП), в процентах": {
+            "indicator": "SME_GDP_SHARE",
+            "unit": "PCT"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

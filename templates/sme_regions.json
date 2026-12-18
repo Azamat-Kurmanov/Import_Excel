@@ -1,0 +1,106 @@
+{
+  "code": "sme_regions",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Основные показатели деятельности субъектов МСП",
+      "количество зарегистрированных субъектов МСП, единиц"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS"
+    },
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "основные показатели деятельности субъектов мсп"
+        },
+        "header_rows": [
+          3,
+          5
+        ],
+        "first_row": 6,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "col_labels": {
+          "количество зарегистрированных субъектов МСП, единиц": {
+            "indicator": "SME_REGISTERED",
+            "unit": "COUNT"
+          },
+          "количество действующих субъектов МСП, единиц": {
+            "indicator": "SME_ACTIVE",
+            "unit": "COUNT"
+          },
+          "численность занятых в МСП, человек": {
+            "indicator": "SME_EMPLOYED",
+            "unit": "PERSON"
+          },
+          "выпуск продукции субъектами МСП, млн. тенге": {
+            "indicator": "SME_OUTPUT",
+            "unit": "KZT_MLN"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ]
+      },
+      {
+        "start": {
+          "col": "A",
+          "regex": "продолжение"
+        },
+        "header_rows": [
+          2,
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              2
+            ]
+          }
+        ],
+        "col_labels": {
+          "количество зарегистрированных субъектов МСП, единиц": {
+            "indicator": "SME_REGISTERED",
+            "unit": "COUNT"
+          },
+          "количество действующих субъектов МСП, единиц": {
+            "indicator": "SME_ACTIVE",
+            "unit": "COUNT"
+          },
+          "численность занятых в МСП, человек": {
+            "indicator": "SME_EMPLOYED",
+            "unit": "PERSON"
+          },
+          "выпуск продукции субъектами МСП, млн. тенге": {
+            "indicator": "SME_OUTPUT",
+            "unit": "KZT_MLN"
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ]
+      }
+    ]
+  }
+}

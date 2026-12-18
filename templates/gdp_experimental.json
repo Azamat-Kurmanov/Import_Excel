@@ -1,0 +1,149 @@
+{
+  "code": "gdp_experimental",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "ВВП, сформированные методами производства, доходов и конечного использования на экспериментальной основе"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "EXPERIMENTAL"
+    },
+    "cells": [
+      {
+        "cell": "A14",
+        "axis": "period",
+        "regex": "20\\d\\d год"
+      }
+    ],
+    "stop": "валовой внутренний продукт методом производства представляет",
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "компоненты"
+        },
+        "header_rows": [
+          1,
+          2
+        ],
+        "first_row": 3,
+        "first_col": "B",
+        "ignore": "3\\. методологические пояснения",
+        "col_labels": {
+          "Валовая добавленная стоимость": {},
+          "В том числе": {},
+          "оплата труда": {
+            "GDP_INCOME": "COMPENSATION"
+          },
+          "другие налоги на производство": {
+            "GDP_INCOME": "OTHER_TAXES"
+          },
+          "валовая прибыль/ валовой смешанный доход": {
+            "GDP_INCOME": "PROFIT"
+          }
+        },
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого ВДС по видам экономической деятельности": {
+            "activity": null
+          },
+          "Чистые налоги на продукты и импорт": {
+            "activity": null,
+            "indicator": "NET_PRODUCT_TAX"
+          },
+          "Налоги на продукты и импорт": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_PRODUCTION": "TAXES"
+          },
+          "Субсидии на продукты и импорт": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_PRODUCTION": "SUBSIDIES"
+          },
+          "Валовой внутренний продукт": {
+            "activity": null,
+            "indicator": "GDP"
+          },
+          "Расходы на конечное потребление": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "FINAL_CONSUMPTION"
+          },
+          "домашних хозяйств": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "HOUSEHOLDS"
+          },
+          "органов государственного управления": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "GOVERNMENT"
+          },
+          "на индивидуальные товары и услуги": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "GOV_INDIVIDUAL"
+          },
+          "на коллективные услуги": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "GOV_COLLECTIVE"
+          },
+          "некоммерческих организаций, обслуживающих домашние хозяйства": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "NPISH"
+          },
+          "Валовое накопление": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "GCF"
+          },
+          "валовое накопление основного капитала": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "GFCF"
+          },
+          "изменение запасов материальных оборотных средств": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "INVENTORIES"
+          },
+          "приобретение минус выбытие ценностей": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "VALUABLES"
+          },
+          "Чистый экспорт": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "NET_EXPORT"
+          },
+          "экспорт товаров и услуг": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "EXPORT"
+          },
+          "импорт товаров и услуг": {
+            "activity": null,
+            "indicator": "GDP",
+            "GDP_USE": "IMPORT"
+          }
+        }
+      }
+    ]
+  }
+}

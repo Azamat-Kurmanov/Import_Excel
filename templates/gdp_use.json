@@ -1,0 +1,50 @@
+{
+  "code": "gdp_use",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Валовой внутренний продукт методом конечного использования, в текущих ценах",
+      "код КСП"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "BASE"
+    },
+    "stop": "1\\) проведены",
+    "blocks": [
+      {
+        "header_rows": [
+          4
+        ],
+        "first_row": 5,
+        "first_col": "C",
+        "ignore": "\\d{4,}",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "GDP_USE",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт": {
+            "GDP_USE": null
+          }
+        }
+      }
+    ]
+  }
+}

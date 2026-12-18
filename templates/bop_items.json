@@ -1,0 +1,14 @@
+{
+  "code": "bop_items",
+  "source": "NBK",
+  "priority": 10,
+  "signature": {"all": ["Платежный баланс Республики Казахстан: стандартное представление"]},
+  "rules": {
+    "constants": {"source": "NBK", "indicator": "BOP", "unit": "USD_MLN", "region": "0"},
+    "blocks": [{
+      "header_rows": [3], "first_row": 4, "first_col": "C",
+      "cols": [{"axis": "period", "rows": [3], "carry_year": true}],
+      "rows": [{"axis": "BOP_ITEM", "col": "B", "by": "code", "name_col": "A"}]
+    }]
+  }
+}

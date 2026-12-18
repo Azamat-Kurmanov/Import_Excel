@@ -1,0 +1,82 @@
+{
+  "code": "loans_households_regions",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Кредиты, выданные населению* банковским сектором, в региональном разрезе"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_ISSUED",
+      "unit": "KZT_MLN",
+      "BORROWER": "HOUSEHOLDS"
+    },
+    "stop": "\\*не включает",
+    "blocks": [
+      {
+        "header_rows": [
+          4,
+          5,
+          6
+        ],
+        "first_row": 7,
+        "first_col": "B",
+        "mode": "sticky",
+        "skip": "в том числе|всего|кратко.*",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          },
+          {
+            "axis": "CURRENCY",
+            "rows": [
+              5
+            ]
+          },
+          {
+            "axis": "LOAN_TERM",
+            "rows": [
+              6
+            ]
+          }
+        ],
+        "col_labels": {
+          "всего": {
+            "CURRENCY": null,
+            "LOAN_TERM": null
+          }
+        },
+        "rows": [
+          {
+            "axis": "region",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Всего по Республике": {
+            "LOAN_PURPOSE": null,
+            "region": "0"
+          },
+          "Ипотечные займы, всего": {
+            "LOAN_PURPOSE": "MORTGAGE",
+            "region": "0"
+          },
+          "Займы на потребительские цели, всего": {
+            "LOAN_PURPOSE": "CONSUMER",
+            "region": "0"
+          },
+          "Займы на прочие цели, всего": {
+            "LOAN_PURPOSE": "OTHER",
+            "region": "0"
+          }
+        }
+      }
+    ]
+  }
+}

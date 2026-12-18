@@ -1,0 +1,77 @@
+{
+  "code": "loans_activity_issued",
+  "source": "NBK",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Кредиты, выданные банковским сектором субъектам предпринимательства, по видам экономической деятельности"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "NBK",
+      "indicator": "LOAN_ISSUED",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "BORROWER": "BUSINESS"
+    },
+    "blocks": [
+      {
+        "first_col": "B",
+        "mode": "sticky",
+        "ignore": "из них.*|в том числе",
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "carry": true
+          }
+        ],
+        "labels": {
+          "Всего выдано кредитов субъектам предпринимательства": {
+            "LOAN_TERM": null,
+            "activity": null
+          },
+          "Краткосрочные кредиты, выданные субъектам предпринимательства": {
+            "LOAN_TERM": "SHORT",
+            "activity": null
+          },
+          "Долгосрочные кредиты, выданные субъектам предпринимательства": {
+            "LOAN_TERM": "LONG",
+            "activity": null
+          },
+          "1. Горнодобывающая промышленность и разработка карьеров": {
+            "activity": "OKED:B"
+          },
+          "2. Обрабатывающая промышленность": {
+            "activity": "OKED:C"
+          },
+          "3. Прочие отрасли промышленности": {
+            "activity": "AGG:OTHER_INDUSTRY"
+          }
+        },
+        "header_rows": [
+          4,
+          5
+        ],
+        "first_row": 6,
+        "skip": "\\d\\d\\.\\d\\d|сумма",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              4
+            ]
+          }
+        ],
+        "col_labels": {
+          "Сумма": {},
+          "%": {
+            "indicator": "LOAN_RATE",
+            "unit": "PCT"
+          }
+        }
+      }
+    ]
+  }
+}

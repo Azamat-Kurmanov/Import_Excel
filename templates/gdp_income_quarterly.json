@@ -1,0 +1,50 @@
+{
+  "code": "gdp_income_quarterly",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "ВВП методом доходов, в текущих ценах"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GDP",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "Q_INCOME"
+    },
+    "stop": "\\*отчетные",
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "GDP_INCOME",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Валовой внутренний продукт": {
+            "GDP_INCOME": null
+          }
+        }
+      }
+    ]
+  }
+}

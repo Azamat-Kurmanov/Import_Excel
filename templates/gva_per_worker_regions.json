@@ -1,0 +1,58 @@
+{
+  "code": "gva_per_worker_regions",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "ВДС на одного занятого, тыс. теңге"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA_PER_WORKER",
+      "unit": "KZT_THS"
+    },
+    "stop": "1\\) согласно",
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "20\\d\\d"
+        },
+        "header_rows": [
+          2,
+          3
+        ],
+        "first_row": 4,
+        "first_col": "B",
+        "cols": [
+          {
+            "axis": "region",
+            "rows": [
+              2
+            ]
+          },
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ],
+            "year_cell": "A1"
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого по отраслям": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

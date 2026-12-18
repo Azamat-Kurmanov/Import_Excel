@@ -1,0 +1,115 @@
+{
+  "code": "labor_productivity_activity",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Индексы производительности труда по отрасли"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "unit": "PCT",
+      "region": "0"
+    },
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "индексы производительности труда по отрасли.*"
+        },
+        "constants": {
+          "indicator": "LABOR_PROD_INDEX"
+        },
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "first_col": "C",
+        "ignore": "секция .*",
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "by": "code",
+            "name_col": "B"
+          },
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Информация (ОКЭД-ы: 58,59,60)": {
+            "activity": "AGG:INFORMATION"
+          },
+          "Информация( ОКЭД-ы: 58,59,60)": {
+            "activity": "AGG:INFORMATION"
+          },
+          "Связь (ОКЭД-ы: 61, 62, 63)": {
+            "activity": "AGG:COMMUNICATION"
+          }
+        }
+      },
+      {
+        "start": {
+          "col": "*",
+          "regex": "в % к уровню 2019 года, 2019 год = 100"
+        },
+        "header_rows": [
+          2,
+          3
+        ],
+        "first_row": 4,
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              2,
+              3
+            ]
+          }
+        ],
+        "first_col": "C",
+        "ignore": "секция .*",
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "by": "code",
+            "name_col": "B"
+          },
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Информация (ОКЭД-ы: 58,59,60)": {
+            "activity": "AGG:INFORMATION"
+          },
+          "Информация( ОКЭД-ы: 58,59,60)": {
+            "activity": "AGG:INFORMATION"
+          },
+          "Связь (ОКЭД-ы: 61, 62, 63)": {
+            "activity": "AGG:COMMUNICATION"
+          }
+        },
+        "constants": {
+          "indicator": "LABOR_PROD_INDEX_2019"
+        }
+      }
+    ]
+  }
+}

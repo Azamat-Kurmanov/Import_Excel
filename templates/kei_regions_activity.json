@@ -1,0 +1,56 @@
+{
+  "code": "kei_regions_activity",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Индекс краткосрочного экономического индикатора по отраслям экономики регионов"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "KEI_IFO",
+      "unit": "PCT"
+    },
+    "blocks": [
+      {
+        "start": {
+          "col": "A",
+          "regex": "\\d{1,2}"
+        },
+        "cells": [
+          {
+            "cell": "A1",
+            "axis": "region",
+            "by": "code"
+          }
+        ],
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "B"
+          }
+        ],
+        "labels": {
+          "Индекс краткосрочного экономического индикатора": {
+            "activity": null
+          }
+        }
+      }
+    ]
+  }
+}

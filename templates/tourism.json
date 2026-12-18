@@ -1,0 +1,179 @@
+{
+  "code": "tourism",
+  "source": "BNS",
+  "priority": 100,
+  "signature": {
+    "all": [
+      "Основные показатели развития туризма в Республике Казахстан"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "region": "0"
+    },
+    "stop": "1\\)с 2013",
+    "blocks": [
+      {
+        "header_rows": [
+          3
+        ],
+        "first_row": 4,
+        "first_col": "C",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3
+            ]
+          }
+        ],
+        "labels": {
+          "Валовая добавленная стоимость, создаваемая в отраслях туризма (ВДСОТ), млрд. тенге": {
+            "indicator": "TOURISM_GVA",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "ИФО ВДС, создаваемая в отраслях туризма, в % к предыдущему году": {
+            "indicator": "TOURISM_GVA_IFO",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля валовой добавленной стоимости, создаваемой в отраслях туризма (ВДСОТ) в ВВП, в %": {
+            "indicator": "TOURISM_GVA_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Индекс производительности труда в отраслях туризма, в % к предыдущему году": {
+            "indicator": "TOURISM_LABOR_PROD_INDEX",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Валовая добавленная стоимость, создаваемая непосредственно в туризме (ВДСНТ), млрд. тенге": {
+            "indicator": "TOURISM_DIRECT_GVA",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "ИФО ВДС, создаваемая непосредственно в туризме2), в % к предыдущему году": {
+            "indicator": "TOURISM_DIRECT_GVA_IFO",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля валовой добавленной стоимости, непосредственно в туризме (ВДСНТ) в ВВП2), в %": {
+            "indicator": "TOURISM_DIRECT_GVA_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Внутреннее предложение (выпуск) отраслей туризма, млрд. тенге": {
+            "indicator": "TOURISM_OUTPUT",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Потребление, относящееся к туризму внутри страны, млрд. тенге": {
+            "indicator": "TOURISM_DOMESTIC_CONSUMPTION",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля потребления, относящегося к туризму внутри страны, во внутреннем предложении отраслей туризма, в %": {
+            "indicator": "TOURISM_DOMESTIC_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Потребление, относящееся к въездному туризму, млрд. тенге": {
+            "indicator": "TOURISM_INBOUND_CONSUMPTION",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля потребления, относящегося к въездному туризму, % в:": {
+            "indicator": "TOURISM_INBOUND_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Валовом внутреннем продукте": {
+            "GDP_USE": null
+          },
+          "Экспорте товаров и услуг": {
+            "GDP_USE": "EXPORT"
+          },
+          "Экспорте услуг": {
+            "GDP_USE": "EXPORT_SERVICES"
+          },
+          "Потребление, относящееся к выездному туризму, млрд. тенге": {
+            "indicator": "TOURISM_OUTBOUND_CONSUMPTION",
+            "unit": "KZT_BLN",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля потребления, относящегося к выездному туризму, % в:": {
+            "indicator": "TOURISM_OUTBOUND_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Импорте товаров и услуг": {
+            "GDP_USE": "IMPORT"
+          },
+          "Импорте услуг": {
+            "GDP_USE": "IMPORT_SERVICES"
+          },
+          "Число посетителей, въехавших в Казахстан, тыс. человек": {
+            "indicator": "TOURISM_ARRIVALS",
+            "unit": "PERSON_THS",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Число посетителей, выехавших из Казахстана, тыс. человек": {
+            "indicator": "TOURISM_DEPARTURES",
+            "unit": "PERSON_THS",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Число юридических лиц, зарегистрированных в отраслях туризма, единиц": {
+            "indicator": "TOURISM_COMPANIES",
+            "unit": "COUNT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Численность занятых в отраслях туризма, тыс. человек": {
+            "indicator": "TOURISM_EMPLOYED",
+            "unit": "PERSON_THS",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Доля занятых в туризме в общей численности занятых, в %": {
+            "indicator": "TOURISM_EMPLOYED_SHARE",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "Индекс изменения численности занятого населения в туризме, в % к предыдущему году3)": {
+            "indicator": "TOURISM_EMPLOYED_INDEX",
+            "unit": "PCT",
+            "GDP_USE": null,
+            "SEX": null
+          },
+          "в том числе в разбивке по полу:": {},
+          "мужчины": {
+            "SEX": "MALE"
+          },
+          "женщины": {
+            "SEX": "FEMALE"
+          }
+        }
+      }
+    ]
+  }
+}

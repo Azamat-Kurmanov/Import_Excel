@@ -1,0 +1,68 @@
+{
+  "code": "gva_income_quarterly",
+  "source": "BNS",
+  "priority": 110,
+  "signature": {
+    "all": [
+      "Образование доходов по видам экономической деятельности, в текущих ценах"
+    ]
+  },
+  "rules": {
+    "constants": {
+      "source": "BNS",
+      "indicator": "GVA",
+      "unit": "KZT_MLN",
+      "region": "0",
+      "GDP_VARIANT": "Q_INCOME"
+    },
+    "stop": "\\*отчетные",
+    "blocks": [
+      {
+        "header_rows": [
+          3,
+          4
+        ],
+        "first_row": 5,
+        "first_col": "B",
+        "mode": "sticky",
+        "cols": [
+          {
+            "axis": "period",
+            "rows": [
+              3,
+              4
+            ]
+          }
+        ],
+        "headings": "(?!валов|оплата|другие чистые|чистые налоги).*",
+        "rows": [
+          {
+            "axis": "activity",
+            "col": "A",
+            "carry": true
+          },
+          {
+            "axis": "GDP_INCOME",
+            "col": "A"
+          }
+        ],
+        "labels": {
+          "Итого по видам экономической деятельности": {
+            "activity": null
+          },
+          "Валовая добавленная стоимость": {
+            "GDP_INCOME": null
+          },
+          "Чистые налоги на продукты": {
+            "indicator": "NET_PRODUCT_TAX",
+            "GDP_INCOME": null
+          },
+          "Валовой внутренний продукт": {
+            "indicator": "GDP",
+            "GDP_INCOME": null
+          }
+        }
+      }
+    ]
+  }
+}

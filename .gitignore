@@ -6,3 +6,4 @@ __pycache__/
 .superpowers/
 out/
 docs/
+errors/
